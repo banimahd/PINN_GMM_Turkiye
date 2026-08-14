@@ -10,7 +10,7 @@
 
 3. **Single Scenario Analysis**:
    - Enter earthquake parameters directly into the interface (Mw, RJB, VS30, FM).
-   - Click the **'Process'** or **'Calculate'** button to compute intensity measures.
+   - Click the **'Run'**  button to compute intensity measures.
    - View the graphical output (PGA, PGV, PSa) displayed in the interface.
 
 4. **Batch Processing (Multiple Scenarios)**:
