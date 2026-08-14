@@ -17,7 +17,7 @@
    - A dedicated button on the **right side** of the interface allows you to analyze multiple scenarios.
    - First, open the **`Input.xlsx`** file located in the folder and enter your desired scenarios (each row represents one scenario).
    - Click the batch processing button and select the Excel file.
-   - After processing, the results will be saved automatically in the **`Output.xlsx`** file within the same folder.
+   - After processing, the results will be saved automatically in the **`Results.xlsx`** file within the same folder.
 
 ### Notes
 - All input parameters must be within the valid ranges (see documentation).
