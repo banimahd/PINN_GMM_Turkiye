@@ -1,4 +1,4 @@
-# PINN_GMM_Turkie
+# PINN_GMM_Turkiye
 
 ## 📖 How to Use
 
